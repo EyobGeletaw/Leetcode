@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/EyobGeletaw/Leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/EyobGeletaw/Leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/EyobGeletaw/Leetcode/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/EyobGeletaw/Leetcode/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/EyobGeletaw/Leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/EyobGeletaw/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/EyobGeletaw/Leetcode/tree/master/0202-happy-number) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/EyobGeletaw/Leetcode/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/EyobGeletaw/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/EyobGeletaw/Leetcode/tree/master/0268-missing-number) |
 | [1763-longest-nice-substring](https://github.com/EyobGeletaw/Leetcode/tree/master/1763-longest-nice-substring) |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/EyobGeletaw/Leetcode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/EyobGeletaw/Leetcode/tree/master/0258-add-digits) |
 | [1920-build-array-from-permutation](https://github.com/EyobGeletaw/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/EyobGeletaw/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -151,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/EyobGeletaw/Leetcode/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/EyobGeletaw/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/EyobGeletaw/Leetcode/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/EyobGeletaw/Leetcode/tree/master/0067-add-binary) |
 | [0151-reverse-words-in-a-string](https://github.com/EyobGeletaw/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/EyobGeletaw/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/EyobGeletaw/Leetcode/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
