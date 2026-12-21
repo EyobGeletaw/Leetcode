@@ -182,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/EyobGeletaw/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/EyobGeletaw/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/EyobGeletaw/Leetcode/tree/master/0383-ransom-note) |
+| [0856-score-of-parentheses](https://github.com/EyobGeletaw/Leetcode/tree/master/0856-score-of-parentheses) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/EyobGeletaw/Leetcode/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/EyobGeletaw/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1598-crawler-log-folder](https://github.com/EyobGeletaw/Leetcode/tree/master/1598-crawler-log-folder) |
@@ -299,12 +300,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/EyobGeletaw/Leetcode/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/EyobGeletaw/Leetcode/tree/master/0071-simplify-path) |
 | [0739-daily-temperatures](https://github.com/EyobGeletaw/Leetcode/tree/master/0739-daily-temperatures) |
+| [0856-score-of-parentheses](https://github.com/EyobGeletaw/Leetcode/tree/master/0856-score-of-parentheses) |
 | [1598-crawler-log-folder](https://github.com/EyobGeletaw/Leetcode/tree/master/1598-crawler-log-folder) |
 | [2390-removing-stars-from-a-string](https://github.com/EyobGeletaw/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/EyobGeletaw/Leetcode/tree/master/0020-valid-parentheses) |
+| [0856-score-of-parentheses](https://github.com/EyobGeletaw/Leetcode/tree/master/0856-score-of-parentheses) |
 ## Trie
 |  |
 | ------- |
